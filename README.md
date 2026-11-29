@@ -9,19 +9,19 @@
 
 ---
 
-## 📊 Live Metrics Snapshot (Updated: Sat, 28 Nov 2026 05:42:57 GMT)
+## 📊 Live Metrics Snapshot (Updated: Sun, 29 Nov 2026 04:51:09 GMT)
 
 | Metric | Latest Value | Context |
 |---|---|---|
-| **SOL Price** | **$71.3** | 24h Change: `-2.47%` |
-| **Solana DeFi TVL** | **$4.64B** | Total Value Locked across Solana protocols |
-| **Market Capitalization** | **$42.24B** | Circulating market value |
-| **24h Trading Volume** | **$2.37B** | Global 24h SOL volume |
-| **Estimated Network TPS** | **N/A TPS** | Non-vote TPS: `~N/A TPS` |
-| **Current Epoch** | **Epoch #N/A** | Progress: `N/A%` |
-| **Slot Height** | **#N/A** | Current absolute block height |
-| **Lifetime Network Txs** | **N/A** | Total lifetime processed instructions |
-| **Historical Snapshots Logged** | **56 entries** | Stored in [`data/history.json`](./data/history.json) |
+| **SOL Price** | **$70.33** | 24h Change: `-1.75%` |
+| **Solana DeFi TVL** | **$4.58B** | Total Value Locked across Solana protocols |
+| **Market Capitalization** | **$41.63B** | Circulating market value |
+| **24h Trading Volume** | **$1.36B** | Global 24h SOL volume |
+| **Estimated Network TPS** | **1,113 TPS** | Non-vote TPS: `~1,113 TPS` |
+| **Current Epoch** | **Epoch #1100** | Progress: `6.82%` |
+| **Slot Height** | **#475.23M** | Current absolute block height |
+| **Lifetime Network Txs** | **568.84B** | Total lifetime processed instructions |
+| **Historical Snapshots Logged** | **57 entries** | Stored in [`data/history.json`](./data/history.json) |
 
 ---
 
