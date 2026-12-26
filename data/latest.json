@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-25",
-  "timestamp": "2026-12-25T04:00:25.377Z",
+  "date": "2026-12-26",
+  "timestamp": "2026-12-26T03:58:51.801Z",
   "market": {
-    "priceUsd": 61.47,
-    "change24hPct": 4.14,
-    "marketCapUsd": 36657544780,
-    "volume24hUsd": 2993253883
+    "priceUsd": 59.98,
+    "change24hPct": -2.4,
+    "marketCapUsd": 35787147081,
+    "volume24hUsd": 2087583216
   },
   "defi": {
-    "tvlUsd": 4127796161
+    "tvlUsd": 4125812852
   },
   "network": {
-    "epoch": 1124,
-    "slotHeight": 485656273,
-    "epochProgressPct": 20.43,
-    "totalTransactions": 572709196328,
-    "estimatedTps": 1718,
-    "nonVoteTps": 1718
+    "epoch": 1125,
+    "slotHeight": 486055454,
+    "epochProgressPct": 12.84,
+    "totalTransactions": 572852129223,
+    "estimatedTps": 1857,
+    "nonVoteTps": 1857
   }
 }
