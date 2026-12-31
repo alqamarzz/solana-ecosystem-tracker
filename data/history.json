@@ -1846,5 +1846,26 @@
       "estimatedTps": 2138,
       "nonVoteTps": 2138
     }
+  },
+  {
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31T04:33:28.683Z",
+    "market": {
+      "priceUsd": 61.12,
+      "change24hPct": 3.55,
+      "marketCapUsd": 36478881785,
+      "volume24hUsd": 2430896542
+    },
+    "defi": {
+      "tvlUsd": 3950692073
+    },
+    "network": {
+      "epoch": 1129,
+      "slotHeight": 488061822,
+      "epochProgressPct": 77.27,
+      "totalTransactions": 573765784021,
+      "estimatedTps": 2779,
+      "nonVoteTps": 2779
+    }
   }
 ]
